@@ -1,0 +1,9 @@
+eclipse.preferences.version=1
+encoding//src/com/smarthome/core/SmartHomeHub.java=UTF-8
+encoding//src/com/smarthome/device/Device.java=UTF-8
+encoding//src/com/smarthome/factory/DeviceFactory.java=UTF-8
+encoding//src/com/smarthome/main/Main.java=UTF-8
+encoding//src/com/smarthome/observer/Dashboard.java=UTF-8
+encoding//src/com/smarthome/observer/Observer.java=UTF-8
+encoding//src/com/smarthome/observer/Subject.java=UTF-8
+encoding/<project>=windows-1252
